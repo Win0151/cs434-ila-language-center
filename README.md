@@ -21,3 +21,5 @@
    - **Nhân viên (Staff):** `staff@ila-center.edu.vn` / `123456`
    - **Giảng viên:** `teacher@ila-center.edu.vn` / `123456`
    - **Học viên:** `student@ila-center.edu.vn` / `123456`
+
+- Cap nhat huong dan Git Flow va quy trinh kiem thu CS434
